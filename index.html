@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+    <title>Panorama of Games</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.0.4/reset.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.0.4/reveal.min.css">
+    <!-- Using black theme as base -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.0.4/theme/black.min.css">
+
+    <style>
+        /* Custom Styles for Panorama of Games */
+        .reveal {
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+        }
+
+        .reveal h1, .reveal h2, .reveal h3, .reveal h4, .reveal h5, .reveal h6 {
+            text-transform: none; /* Keep original casing */
+            font-weight: 700;
+            color: #ffffff;
+            letter-spacing: normal;
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+        }
+        
+        .reveal .slide-background {
+            background-color: #0b0c10; /* Deep dark background */
+        }
+
+        .accent {
+            color: #66fcf1; /* Cyan accent */
+        }
+
+        .accent-alt {
+            color: #45a29e; /* Muted cyan */
+        }
+        
+        .accent-warm {
+            color: #ffb703; /* Gold/yellow accent for pan elements */
+        }
+
+        .reveal p {
+            line-height: 1.5;
+            color: #c5c6c7;
+        }
+
+        .reveal ul {
+            list-style-type: none;
+            padding: 0;
+            text-align: left;
+        }
+
+        .reveal ul li {
+            position: relative;
+            padding-left: 30px;
+            margin-bottom: 15px;
+            color: #c5c6c7;
+        }
+
+        .reveal ul li::before {
+            content: "▹";
+            position: absolute;
+            left: 0;
+            color: #66fcf1;
+        }
+
+        .reveal blockquote {
+            border-left: 5px solid #ffb703;
+            background: rgba(255, 255, 255, 0.05);
+            padding: 20px 30px;
+            font-style: italic;
+            box-shadow: none;
+            width: 80%;
+            margin: 20px auto;
+            border-radius: 4px;
+            color: #ffffff;
+        }
+
+        .game-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            text-align: left;
+            font-size: 0.7em;
+        }
+
+        .game-card {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 3px solid #66fcf1;
+        }
+
+        .game-card h4 {
+            margin: 0 0 10px 0;
+            font-size: 1.2em;
+            color: #ffffff;
+        }
+
+        .game-card p {
+            margin: 0;
+            font-size: 0.9em;
+        }
+        
+        .tag {
+            display: inline-block;
+            background: rgba(102, 252, 241, 0.1);
+            color: #66fcf1;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 0.7em;
+            margin-right: 5px;
+            margin-top: 5px;
+        }
+
+        .footer {
+            position: absolute;
+            bottom: 20px;
+            left: 20px;
+            font-size: 0.4em;
+            color: #45a29e;
+            z-index: 1000;
+        }
+    </style>
+</head>
+<body>
+    <div class="reveal">
+        <div class="slides">
+
+            <!-- Title Slide -->
+            <section data-auto-animate>
+                <h1 class="accent">Panorama of Games</h1>
+                <h3>A Rocket Ship of Possibilities</h3>
+                <p style="margin-top: 50px;">
+                    <small>Keir Starr • Alissa Noel • 7000 Others</small>
+                </p>
+            </section>
+
+            <!-- 7000 Others Story -->
+            <section data-auto-animate>
+                <h2><span class="accent-warm">7000 Others</span></h2>
+                <blockquote>
+                    "Pan in the White House<br>
+                    Pan in the Hall<br>
+                    Pan playing on the great China Wall<br>
+                    Playing in the Taj Mahal<br>
+                    Playing a tune<br>
+                    <span class="accent">And one day, I will carry pan to the moon</span><br>
+                    Yes, one day, I will carry pan to the moon."
+                </blockquote>
+            </section>
+
+            <!-- Limitless Potential -->
+            <section data-auto-animate>
+                <h2>Limitless <span class="accent">Potential</span></h2>
+                <p>That sense of possibility is exactly what inspired our team to bring technology to our culture.</p>
+                <p class="fragment fade-up">Watching Joshua Regrello's real-life journey—taking pan to Christ the Redeemer, the Taj Mahal, and the Great Wall of China.</p>
+                <p class="fragment fade-up accent-warm">We didn't just want to play games. We wanted to build a "Panorama of Games."</p>
+            </section>
+
+            <!-- The Problem Gap -->
+            <section>
+                <h2>The <span class="accent">Problem</span></h2>
+                <h4 style="margin-bottom: 30px;">What is the specific gap?</h4>
+                <ul>
+                    <li class="fragment fade-up">Steelband culture is <span class="accent-warm">not represented with high fidelity</span> in existing music games or interactive learning tools.</li>
+                    <li class="fragment fade-up">Most music games treat the instrument as generic “note‑hitting,” flattening the cultural reality.</li>
+                    <li class="fragment fade-up">They miss the orchestration: <span class="accent">sections, the engine room, arranging, and the logistics of the drag.</span></li>
+                </ul>
+            </section>
+
+            <!-- Why it Matters -->
+            <section data-transition="convex">
+                <h2>Why It <span class="accent">Matters</span></h2>
+                <p>Who is affected?</p>
+                <ul>
+                    <li>Youth in Trinidad & Tobago</li>
+                    <li>Pan students and educators</li>
+                    <li>Diaspora communities & cultural audiences</li>
+                </ul>
+                <div class="fragment fade-up" style="margin-top: 30px; background: rgba(255, 183, 3, 0.1); padding: 20px; border-left: 4px solid #ffb703;">
+                    <p style="margin: 0;">Steelpan is the national instrument.<br>If the lived mechanics of a steelband aren’t captured, the cultural knowledge risks <strong>flattening into spectacle rather than living tradition</strong>.</p>
+                </div>
+            </section>
+
+            <!-- The Solution -->
+            <section>
+                <h2>The <span class="accent">Solution</span></h2>
+                <blockquote>
+                    <span class="accent">Panorama of Games</span> is a web‑based collection of steelpan and cultural interactive experiences.
+                </blockquote>
+                <p class="fragment">To teach how pan actually works, not just simulate sound.</p>
+            </section>
+
+            <!-- The Lineup Grid -->
+            <section>
+                <h3>The <span class="accent">Lineup</span></h3>
+                <div class="game-grid">
+                    <div class="game-card fragment">
+                        <h4>Steelpan Synth-Wave</h4>
+                        <p>Rhythm game "playing" a digital steelpan to Calypso/Soca.</p>
+                        <span class="tag">Music</span><span class="tag">Rhythm</span>
+                    </div>
+                    <div class="game-card fragment">
+                        <h4>Midnight Robber's Word-Weaver</h4>
+                        <p>Construct intricate speeches to defeat opponents.</p>
+                        <span class="tag">Typing</span><span class="tag">Folklore</span>
+                    </div>
+                    <div class="game-card fragment">
+                        <h4>Jab Molassie Physics</h4>
+                        <p>Physics puzzle platformer controlling a fluid Jab Molassie.</p>
+                        <span class="tag">Physics</span><span class="tag">Platformer</span>
+                    </div>
+                    <div class="game-card fragment">
+                        <h4>The Bois Battle</h4>
+                        <p>2D silhouette fighting game based on Kalinda.</p>
+                        <span class="tag">Fighting</span><span class="tag">Action</span>
+                    </div>
+                    <div class="game-card fragment">
+                        <h4>The Lost Arawak Artifacts</h4>
+                        <p>Carefully remove soil layers to find Amerindian artifacts.</p>
+                        <span class="tag">Puzzle</span><span class="tag">History</span>
+                    </div>
+                    <div class="game-card fragment">
+                        <h4>Pan Man Chronicles</h4>
+                        <p>Travel to legendary steelbands and learn the art of tuning.</p>
+                        <span class="tag">Adventure</span><span class="tag">3D</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Festival of Pan Flagship -->
+            <section data-background-color="#141518">
+                <h2><span class="accent-warm">Festival of Pan:</span><br>Master Arranger</h2>
+                <p>Our flagship rhythm-strategy management game.</p>
+                <ul style="font-size: 0.8em; margin-top: 30px;">
+                    <li class="fragment"><strong>The Role:</strong> Become the Arranger/Captain of a 120‑piece steel orchestra.</li>
+                    <li class="fragment"><strong>Orchestral Reality:</strong> Frontline, Mid‑Section, Background, Engine Room.</li>
+                    <li class="fragment"><strong>The Loop:</strong> Panyard prep → The Drag logistics → Big Stage performance.</li>
+                </ul>
+            </section>
+
+            <!-- What Makes it Different -->
+            <section>
+                <h3>What Makes It <span class="accent">Different?</span></h3>
+                <div style="display: flex; gap: 20px; font-size: 0.8em; margin-top: 40px;">
+                    <div style="flex: 1; background: rgba(255, 255, 255, 0.05); padding: 20px; border-radius: 10px;">
+                        <h4 class="accent">Performance Dynamics</h4>
+                        <p>Performance isn’t just accuracy.</p>
+                        <p>It’s tempo control, dynamics, crowd energy, stamina, Ramajay, and section balance.</p>
+                    </div>
+                    <div class="fragment" style="flex: 1; background: rgba(255, 255, 255, 0.05); padding: 20px; border-radius: 10px;">
+                        <h4 class="accent-warm">Authentic Failure</h4>
+                        <p>Procedural clatter and drift when a section isn’t drilled.</p>
+                        <p>Built using granular Web Audio and realistic spatial audio behavior.</p>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Cultural Impact -->
+            <section>
+                <h2>Cultural <span class="accent">Impact</span></h2>
+                <ul style="font-size: 0.9em;">
+                    <li class="fragment fade-in-then-semi-out">Preserves and communicates steelband structure, vocabulary, and performance roles.</li>
+                    <li class="fragment fade-in-then-semi-out">Builds interactive learning paths for schools, pan yards, and diaspora communities.</li>
+                    <li class="fragment fade-in-then-semi-out">Helps younger audiences understand the complexity of Panorama.</li>
+                    <li class="fragment fade-in-then-semi-out">Creates a digital space celebrating pan as <span class="accent-warm">living, evolving culture</span>.</li>
+                </ul>
+            </section>
+
+            <!-- The Next Step -->
+            <section>
+                <h2>The <span class="accent">Next Step</span></h2>
+                <p>Diving deeper into the pan-playing community.</p>
+                <blockquote>
+                    Working with the <span class="accent-warm">"7000 others"</span> to validate these ideas and collaborate on brand-new ones.
+                </blockquote>
+            </section>
+
+            <!-- Thank You -->
+            <section data-transition="zoom">
+                <h1 class="accent">Thank <span class="accent-warm">You</span></h1>
+                <p>We're excited to see how pan becomes a rocket ship of possibilities for our nation.</p>
+                <div style="margin-top: 50px;">
+                    <a href="https://github.com/..." style="color: #45a29e; font-size: 0.6em; text-decoration: none;">Prototype Demonstration available: <i>Pan Man Chronicles</i></a>
+                </div>
+            </section>
+
+        </div>
+    </div>
+
+    <!-- Reveal.js Scripts from CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.0.4/reveal.min.js"></script>
+    <script>
+        Reveal.initialize({
+            hash: true,
+            controls: true,
+            progress: true,
+            center: true,
+            transition: 'slide',
+            dependencies: []
+        });
+    </script>
+</body>
+</html>
